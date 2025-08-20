@@ -1,0 +1,24 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 50px;
+  transition: background-color 0.5s; /* 色がスムーズに変わる演出 */
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #444;
+  color: #fff;
+}
+button:hover {
+  opacity: 0.8;
+}
